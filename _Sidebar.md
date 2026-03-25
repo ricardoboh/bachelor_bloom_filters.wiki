@@ -7,7 +7,7 @@
 
 ### Česká dokumentace
 
-* **[Úvod (Teorie a architektura)](Home-CZ)**
+* **[Úvod (Teorie a architektura)](Domů)**
 * **[Rychlý start (Použití)](Getting-Started-CZ)**
 
 ---
