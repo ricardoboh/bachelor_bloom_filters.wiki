@@ -1,7 +1,7 @@
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ricardoboh/bachelor_bloom_filters/master/vsb_tuo_logo.png" alt="VŠB – TUO Logo" width="120" />
+  <img src="https://raw.githubusercontent.com/ricardoboh/bachelor_bloom_filters/master/vsb_tuo_logo.png" alt="VŠB – TUO Logo" width="320" />
 </p>
 
 <p align="center">
