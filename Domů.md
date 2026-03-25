@@ -31,6 +31,3 @@ Knihovna se skládá ze tří hlavních implementací připravených pro produk�
 Prozkoumejte další stránky Wiki a zjistěte, jak knihovnu používat:
 
 * **[Rychlý start (Instalace a použití)](Getting-Started-CZ)**
-* **[Pokročilá konfigurace a návrhový vzor Builder](Builder-Pattern-CZ)**
-* **[Serializace a ukládání filtrů](Serialization-CZ)**
-* **[Výkonnostní testy a Benchmarky](Benchmarks-CZ)**
