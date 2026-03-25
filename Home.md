@@ -30,7 +30,7 @@ This library consists of three main, production-ready implementations:
 
 Explore the rest of the wiki to learn how to integrate and use the library:
 
-**[Getting Started (Installation & Basic Usage)](Getting-Started)**
-**[Advanced Configuration & The Builder Pattern](Builder-Pattern)**
-**[Serialization & IO Operations](Serialization)**
-**[Benchmarks & Performance Metrics](Benchmarks)**
+* **[Getting Started (Installation & Basic Usage)](Getting-Started)**
+* **[Advanced Configuration & The Builder Pattern](Builder-Pattern)**
+* **[Serialization & IO Operations](Serialization)**
+* **[Benchmarks & Performance Metrics](Benchmarks)**
