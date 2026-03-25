@@ -105,9 +105,12 @@ using BloomFilter.IO;
 var serializer = new BloomFilterSerializer();
 
 // Save to disk
-serializer.Save(filter, "my_filter_state.bin");
+using (var stream = new FileStream("my_filter_state.bin", FileMode.Create))
+{
+    serializer.Save(filter, stream);
+}
 
-// Load from disk
+// Load from the file
 IBloomFilter<string> loadedFilter = serializer.Load("my_filter_state.bin");
 ```
 
@@ -115,9 +118,13 @@ IBloomFilter<string> loadedFilter = serializer.Load("my_filter_state.bin");
 If you need to inspect the internal state of the filter (the mathematically generated parameters and the raw bit/counter arrays), use the `BloomFilterExporter`.
 
 ```csharp
+using System;
 using BloomFilter.IO;
 
+// Assuming 'filter' is already created and populated
 var exporter = new BloomFilterExporter();
+
+// Export the filter's state to a formatted JSON string
 string jsonString = exporter.ExportToJson(filter);
 Console.WriteLine(jsonString);
 ```
@@ -127,11 +134,11 @@ Console.WriteLine(jsonString);
 {
   "Type": "Classic",
   "Parameters": {
-    "M": 95850,
-    "K": 6,
+    "M": 95851,
+    "K": 7,
     "Capacity": 10000,
-    "FalsePositiveRate": 0.01
+    "FalsePositiveRate": 0
   },
-  "Data": "0000100000000000010000000000000010..."
+  "Data": "00000000000000001000000000..."
 }
 ```
