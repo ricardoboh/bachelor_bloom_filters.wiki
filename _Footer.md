@@ -9,7 +9,7 @@
   Author: <strong>Richard Bohunovský</strong><br>
   Supervisor: <strong>doc. Mgr. Jiří Dvorský, Ph.D.</strong><br>
   Department: <strong>Department of Computer Science</strong><br>
-  Year: 2024
+  Year: 2026
 </p>
 
 <p align="center">
