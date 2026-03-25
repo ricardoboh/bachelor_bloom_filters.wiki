@@ -80,7 +80,7 @@ using BloomFilter.BloomFilter;
 // (Assuming standard constructor parameters based on your architecture)
 var scalableFilter = new ScalableBloomFilter<string>(
     initialCapacity: 1000, 
-    targetFalsePositiveRate: 0.01
+    falsePositiveRate: 0.01
 );
 
 // You can keep adding elements indefinitely. 
@@ -91,15 +91,17 @@ for (int i = 0; i < 5000; i++)
 }
 ```
 
-## 5. Saving and Loading (Serialization)
+## 5. Saving, Loading, and Exporting State
 
-You can easily save the state of your filter to a file or stream and load it later, which is perfect for distributed systems or persistent caching.
+The library provides an `IO` module to handle the persistence of your filters.
+
+### 5.1 Binary Serialization (For Storage/Transmission)
+Use the `BloomFilterSerializer` to securely save the exact memory state of any filter to a binary file.
 
 ```csharp
 using BloomFilter.BloomFilter;
 using BloomFilter.IO;
 
-// Assuming 'filter' is already created and populated
 var serializer = new BloomFilterSerializer();
 
 // Save to disk
@@ -107,4 +109,29 @@ serializer.Save(filter, "my_filter_state.bin");
 
 // Load from disk
 IBloomFilter<string> loadedFilter = serializer.Load("my_filter_state.bin");
+```
+
+### 5.2 JSON Export (For Debugging/Human Readability)
+If you need to inspect the internal state of the filter (the mathematically generated parameters and the raw bit/counter arrays), use the `BloomFilterExporter`.
+
+```csharp
+using BloomFilter.IO;
+
+var exporter = new BloomFilterExporter();
+string jsonString = exporter.ExportToJson(filter);
+Console.WriteLine(jsonString);
+```
+
+**Example JSON Output (Classic Filter):**
+```json
+{
+  "Type": "Classic",
+  "Parameters": {
+    "M": 95850,
+    "K": 6,
+    "Capacity": 10000,
+    "FalsePositiveRate": 0.01
+  },
+  "Data": "0000100000000000010000000000000010..."
+}
 ```
