@@ -13,5 +13,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ricardoboh/bachelor_bloom_filters/blob/master/Final_Thesis.pdf" target="_blank">Download Final Thesis (PDF)</a> | <a href="https://github.com/ricardoboh/bachelor_bloom_filters/issues">Report an Issue</a>
+  <a href="https://github.com/ricardoboh/bachelor_bloom_filters/blob/master/Bachelor_thesis_bloom_filters_elaboration.pdf" target="_blank">Download Final Thesis (PDF)</a> | <a href="https://github.com/ricardoboh/bachelor_bloom_filters/issues">Report an Issue</a>
 </p>
